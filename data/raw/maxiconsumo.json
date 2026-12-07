@@ -1,6 +1,6 @@
 {
  "fuente": "https://www.maxiconsumo.com",
- "fecha": "2026-12-06T17:58:52.519026+00:00",
+ "fecha": "2026-12-07T22:58:59.914187+00:00",
  "productos": [
   {
    "cadena": "Maxiconsumo",
@@ -2170,7 +2170,7 @@
    "unidades_por_bulto": 12,
    "condicion": null,
    "stock": "En stock",
-   "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/pastas-secas/fideos/fideos-marolio-mostachol-500-gr-3958.html"
+   "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/pastas-secas/fideos/fideos-marolio-mostachol-rayado-500-gr-3958.html"
   },
   {
    "cadena": "Maxiconsumo",
@@ -2806,20 +2806,6 @@
    "cadena": "Maxiconsumo",
    "sucursal": "Moreno",
    "categoria": "Aceites",
-   "nombre": "ACEITE NUCETE OLIVA SUAVE BOTELLA 500 CC",
-   "sku": "23570",
-   "precio_unidad": 18399.89,
-   "precio_bulto_por_unidad": 15999.9,
-   "precio_bulto_sin_iva": 13223.06,
-   "unidades_por_bulto": 12,
-   "condicion": null,
-   "stock": "En stock",
-   "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/aceites-y-vinagres/aceites/aceite-nucete-oliva-suave-botella-500-cc-23570.html"
-  },
-  {
-   "cadena": "Maxiconsumo",
-   "sucursal": "Moreno",
-   "categoria": "Aceites",
    "nombre": "ACEITE COCINERO OLIVA EXTRA VIRGEN 900 CC",
    "sku": "6954",
    "precio_unidad": 20699.88,
@@ -2843,6 +2829,20 @@
    "condicion": null,
    "stock": "En stock",
    "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/aceites-y-vinagres/aceites/aceite-canuelas-girasol-5-lt-23583.html"
+  },
+  {
+   "cadena": "Maxiconsumo",
+   "sucursal": "Moreno",
+   "categoria": "Aceites",
+   "nombre": "ACEITE NATURA GIRASOL BID 5 LT",
+   "sku": "39",
+   "precio_unidad": 21849.89,
+   "precio_bulto_por_unidad": 18999.91,
+   "precio_bulto_sin_iva": 15702.4,
+   "unidades_por_bulto": 4,
+   "condicion": null,
+   "stock": "En stock",
+   "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/aceites-y-vinagres/aceites/aceite-natura-girasol-bid-5-lt-39.html"
   },
   {
    "cadena": "Maxiconsumo",
@@ -3002,29 +3002,15 @@
    "cadena": "Maxiconsumo",
    "sucursal": "Moreno",
    "categoria": "Aceites",
-   "nombre": "ACEITE NATURA GIRASOL BID 5 LT",
-   "sku": "39",
-   "precio_unidad": 21849.89,
-   "precio_bulto_por_unidad": 18999.91,
-   "precio_bulto_sin_iva": 15702.4,
-   "unidades_por_bulto": 4,
+   "nombre": "ACEITE NUCETE OLIVA SUAVE BOTELLA 500 CC",
+   "sku": "23570",
+   "precio_unidad": 18399.89,
+   "precio_bulto_por_unidad": 15999.9,
+   "precio_bulto_sin_iva": 13223.06,
+   "unidades_por_bulto": null,
    "condicion": null,
-   "stock": "En stock",
-   "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/aceites-y-vinagres/aceites/aceite-natura-girasol-bid-5-lt-39.html"
-  },
-  {
-   "cadena": "Maxiconsumo",
-   "sucursal": "Moreno",
-   "categoria": "Harina",
-   "nombre": "HARINA PUREZA PIZZAS CASERAS 1 KG",
-   "sku": "20846",
-   "precio_unidad": 1724.89,
-   "precio_bulto_por_unidad": 1499.91,
-   "precio_bulto_sin_iva": 1357.38,
-   "unidades_por_bulto": 10,
-   "condicion": null,
-   "stock": "En stock",
-   "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/harinas-y-premezclas/harinas-de-trigo/harina-pureza-pizzas-caseras-1-kg-20846.html"
+   "stock": "Disponibilidad crítica",
+   "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/aceites-y-vinagres/aceites/aceite-nucete-oliva-suave-botella-500-cc-23570.html"
   },
   {
    "cadena": "Maxiconsumo",
@@ -3039,6 +3025,20 @@
    "condicion": null,
    "stock": "En stock",
    "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/harinas-y-premezclas/harinas-de-trigo/harina-pureza-pan-casero-1-kg-14306.html"
+  },
+  {
+   "cadena": "Maxiconsumo",
+   "sucursal": "Moreno",
+   "categoria": "Harina",
+   "nombre": "HARINA PUREZA PIZZAS CASERAS 1 KG",
+   "sku": "20846",
+   "precio_unidad": 1724.89,
+   "precio_bulto_por_unidad": 1499.91,
+   "precio_bulto_sin_iva": 1357.38,
+   "unidades_por_bulto": 10,
+   "condicion": null,
+   "stock": "En stock",
+   "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/harinas-y-premezclas/harinas-de-trigo/harina-pureza-pizzas-caseras-1-kg-20846.html"
   },
   {
    "cadena": "Maxiconsumo",
@@ -3977,20 +3977,6 @@
    "condicion": null,
    "stock": "En stock",
    "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/infusiones/yerbas/yerba-marolio-hierbas-serranas-500-gr-22645.html"
-  },
-  {
-   "cadena": "Maxiconsumo",
-   "sucursal": "Moreno",
-   "categoria": "Yerba",
-   "nombre": "YERBA LA CUMBRECITA NARANJA 500 GR",
-   "sku": "23428",
-   "precio_unidad": 1839.88,
-   "precio_bulto_por_unidad": 1599.9,
-   "precio_bulto_sin_iva": 1322.23,
-   "unidades_por_bulto": 10,
-   "condicion": null,
-   "stock": "En stock",
-   "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/infusiones/yerbas/yerba-la-cumbrecita-naranja-500-gr-23428.html"
   },
   {
    "cadena": "Maxiconsumo",
@@ -5760,20 +5746,6 @@
    "cadena": "Maxiconsumo",
    "sucursal": "Moreno",
    "categoria": "Café",
-   "nombre": "CAFE BONAFIDE SENSACIONES SUAVE 500 GR",
-   "sku": "6685",
-   "precio_unidad": 12649.89,
-   "precio_bulto_por_unidad": 10999.9,
-   "precio_bulto_sin_iva": 9090.83,
-   "unidades_por_bulto": 12,
-   "condicion": null,
-   "stock": "En stock",
-   "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/infusiones/cafe-y-maltas/cafe-bonafide-sensaciones-suave-500-gr-6685.html"
-  },
-  {
-   "cadena": "Maxiconsumo",
-   "sucursal": "Moreno",
-   "categoria": "Café",
    "nombre": "CAFE BONAFIDE SENSACIONES INTENSO 500 GR",
    "sku": "6688",
    "precio_unidad": 12649.89,
@@ -6077,20 +6049,6 @@
    "condicion": null,
    "stock": "En stock",
    "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/infusiones/cafe-y-maltas/cafe-la-virginia-capsulas-equilibrado-52-gr-24357.html"
-  },
-  {
-   "cadena": "Maxiconsumo",
-   "sucursal": "Moreno",
-   "categoria": "Café",
-   "nombre": "CAFE DOLCA ORIGINAL 170 GR",
-   "sku": "19362",
-   "precio_unidad": 9084.88,
-   "precio_bulto_por_unidad": 7899.9,
-   "precio_bulto_sin_iva": 6528.84,
-   "unidades_por_bulto": 12,
-   "condicion": null,
-   "stock": "En stock",
-   "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/infusiones/cafe-y-maltas/cafe-dolca-original-170-gr-19362.html"
   },
   {
    "cadena": "Maxiconsumo",
@@ -6964,20 +6922,6 @@
    "cadena": "Maxiconsumo",
    "sucursal": "Moreno",
    "categoria": "Mayonesa",
-   "nombre": "MAYONESA CAÑUELAS 250 GR",
-   "sku": "29084",
-   "precio_unidad": 1264.87,
-   "precio_bulto_por_unidad": 1099.89,
-   "precio_bulto_sin_iva": 909.0,
-   "unidades_por_bulto": 12,
-   "condicion": null,
-   "stock": "En stock",
-   "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/aderezos-y-condimentos/mayonesas/mayonesa-canuelas-250-gr-29084.html"
-  },
-  {
-   "cadena": "Maxiconsumo",
-   "sucursal": "Moreno",
-   "categoria": "Mayonesa",
    "nombre": "MAYONESA MAYOLIVA SACHET 125 GR",
    "sku": "14806",
    "precio_unidad": 1437.38,
@@ -7169,6 +7113,20 @@
    "condicion": null,
    "stock": "En stock",
    "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/aderezos-y-condimentos/mayonesas/mayonesa-natura-bolsa-2-9-kg-7279.html"
+  },
+  {
+   "cadena": "Maxiconsumo",
+   "sucursal": "Moreno",
+   "categoria": "Mayonesa",
+   "nombre": "MAYONESA CAÑUELAS 250 GR",
+   "sku": "29084",
+   "precio_unidad": 1264.87,
+   "precio_bulto_por_unidad": 1099.89,
+   "precio_bulto_sin_iva": 909.0,
+   "unidades_por_bulto": null,
+   "condicion": null,
+   "stock": "Disponibilidad crítica",
+   "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/aderezos-y-condimentos/mayonesas/mayonesa-canuelas-250-gr-29084.html"
   },
   {
    "cadena": "Maxiconsumo",
@@ -8028,20 +7986,6 @@
    "cadena": "Maxiconsumo",
    "sucursal": "Moreno",
    "categoria": "Galletitas dulces",
-   "nombre": "GALLETITAS PEPITOS MINI 50 gr",
-   "sku": "25463",
-   "precio_unidad": 1034.87,
-   "precio_bulto_por_unidad": 899.89,
-   "precio_bulto_sin_iva": 743.71,
-   "unidades_por_bulto": 54,
-   "condicion": null,
-   "stock": "En stock",
-   "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/galletitas/galletitas-dulces/galletitas-pepitos-mini-50-gr-25463.html"
-  },
-  {
-   "cadena": "Maxiconsumo",
-   "sucursal": "Moreno",
-   "categoria": "Galletitas dulces",
    "nombre": "OBLEA GALLO 20 GR",
    "sku": "21761",
    "precio_unidad": 1092.38,
@@ -8051,20 +7995,6 @@
    "condicion": null,
    "stock": "En stock",
    "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/galletitas/galletitas-dulces/oblea-gallo-20-gr-21761.html"
-  },
-  {
-   "cadena": "Maxiconsumo",
-   "sucursal": "Moreno",
-   "categoria": "Galletitas dulces",
-   "nombre": "GALLETITAS DUQUESA 115 GR",
-   "sku": "6230",
-   "precio_unidad": 1092.38,
-   "precio_bulto_por_unidad": 949.9,
-   "precio_bulto_sin_iva": 785.04,
-   "unidades_por_bulto": 36,
-   "condicion": null,
-   "stock": "En stock",
-   "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/galletitas/galletitas-dulces/galletitas-duquesa-115-gr-6230.html"
   },
   {
    "cadena": "Maxiconsumo",
@@ -9302,20 +9232,6 @@
    "cadena": "Maxiconsumo",
    "sucursal": "Moreno",
    "categoria": "Gaseosas",
-   "nombre": "GASEOSA COCA COLA 600 CC",
-   "sku": "7830",
-   "precio_unidad": 1667.39,
-   "precio_bulto_por_unidad": 1449.91,
-   "precio_bulto_sin_iva": 1198.27,
-   "unidades_por_bulto": 12,
-   "condicion": null,
-   "stock": "En stock",
-   "url": "https://www.maxiconsumo.com/sucursal_moreno/bebidas/gaseosas/gaseosa-coca-cola-600-cc-7830.html"
-  },
-  {
-   "cadena": "Maxiconsumo",
-   "sucursal": "Moreno",
-   "categoria": "Gaseosas",
    "nombre": "GASEOSA FANTA NARANJA ZERO 354 CC",
    "sku": "3393",
    "precio_unidad": 1855.15,
@@ -9876,20 +9792,6 @@
    "cadena": "Maxiconsumo",
    "sucursal": "Moreno",
    "categoria": "Gaseosas",
-   "nombre": "GASEOSA COCA COLA 1,75 LT",
-   "sku": "25143",
-   "precio_unidad": 4254.89,
-   "precio_bulto_por_unidad": 3699.9,
-   "precio_bulto_sin_iva": 3057.77,
-   "unidades_por_bulto": 8,
-   "condicion": null,
-   "stock": "En stock",
-   "url": "https://www.maxiconsumo.com/sucursal_moreno/bebidas/gaseosas/gaseosa-coca-cola-1-75-lt-25143.html"
-  },
-  {
-   "cadena": "Maxiconsumo",
-   "sucursal": "Moreno",
-   "categoria": "Gaseosas",
    "nombre": "GASEOSA SPRITE 1,75 LT",
    "sku": "25144",
    "precio_unidad": 4254.89,
@@ -9969,6 +9871,20 @@
    "condicion": null,
    "stock": "En stock",
    "url": "https://www.maxiconsumo.com/sucursal_moreno/bebidas/gaseosas/gaseosa-fanta-naranja-2-25-lt-3443.html"
+  },
+  {
+   "cadena": "Maxiconsumo",
+   "sucursal": "Moreno",
+   "categoria": "Gaseosas",
+   "nombre": "GASEOSA COCA COLA 600 CC",
+   "sku": "7830",
+   "precio_unidad": 1667.39,
+   "precio_bulto_por_unidad": 1449.91,
+   "precio_bulto_sin_iva": 1198.27,
+   "unidades_por_bulto": null,
+   "condicion": null,
+   "stock": "Disponibilidad crítica",
+   "url": "https://www.maxiconsumo.com/sucursal_moreno/bebidas/gaseosas/gaseosa-coca-cola-600-cc-7830.html"
   },
   {
    "cadena": "Maxiconsumo",
@@ -10744,20 +10660,6 @@
    "cadena": "Maxiconsumo",
    "sucursal": "Moreno",
    "categoria": "Lavandina",
-   "nombre": "LAVANDINA AYUDIN TRIPLE PODER GLACIAR 1 LT",
-   "sku": "378",
-   "precio_unidad": 1839.88,
-   "precio_bulto_por_unidad": 1599.9,
-   "precio_bulto_sin_iva": 1322.23,
-   "unidades_por_bulto": 15,
-   "condicion": null,
-   "stock": "En stock",
-   "url": "https://www.maxiconsumo.com/sucursal_moreno/limpieza/pisos-y-superficies/lavandinas/lavandina-ayudin-triple-poder-glaciar-1-lt-378.html"
-  },
-  {
-   "cadena": "Maxiconsumo",
-   "sucursal": "Moreno",
-   "categoria": "Lavandina",
    "nombre": "LAVANDINA ESENCIAL LIMPIEZA DIARIA 2 LT",
    "sku": "27128",
    "precio_unidad": 1897.38,
@@ -11089,6 +10991,20 @@
    "condicion": null,
    "stock": "En stock",
    "url": "https://www.maxiconsumo.com/sucursal_moreno/limpieza/pisos-y-superficies/lavandinas/lavandina-ayudin-gel-citrica-500-ml-24454.html"
+  },
+  {
+   "cadena": "Maxiconsumo",
+   "sucursal": "Moreno",
+   "categoria": "Lavandina",
+   "nombre": "LAVANDINA AYUDIN TRIPLE PODER GLACIAR 1 LT",
+   "sku": "378",
+   "precio_unidad": 1839.88,
+   "precio_bulto_por_unidad": 1599.9,
+   "precio_bulto_sin_iva": 1322.23,
+   "unidades_por_bulto": null,
+   "condicion": null,
+   "stock": "Disponibilidad crítica",
+   "url": "https://www.maxiconsumo.com/sucursal_moreno/limpieza/pisos-y-superficies/lavandinas/lavandina-ayudin-triple-poder-glaciar-1-lt-378.html"
   },
   {
    "cadena": "Maxiconsumo",
@@ -11696,20 +11612,6 @@
    "cadena": "Maxiconsumo",
    "sucursal": "Moreno",
    "categoria": "Rollos de cocina",
-   "nombre": "ROLLO DE COCINA SUSSEX CLASICO 3X50 UN",
-   "sku": "9334",
-   "precio_unidad": 2242.39,
-   "precio_bulto_por_unidad": 1949.9,
-   "precio_bulto_sin_iva": 1611.49,
-   "unidades_por_bulto": 10,
-   "condicion": null,
-   "stock": "En stock",
-   "url": "https://www.maxiconsumo.com/sucursal_moreno/limpieza/cocina/rollos-de-cocina/rollo-de-cocina-sussex-clasico-3x50-un-9334.html"
-  },
-  {
-   "cadena": "Maxiconsumo",
-   "sucursal": "Moreno",
-   "categoria": "Rollos de cocina",
    "nombre": "ROLLO DE COCINA ELEGANTE PREMIUM 3X60 UN",
    "sku": "28769",
    "precio_unidad": 2299.89,
@@ -11789,6 +11691,20 @@
    "condicion": null,
    "stock": "En stock",
    "url": "https://www.maxiconsumo.com/sucursal_moreno/limpieza/cocina/rollos-de-cocina/rollo-de-cocina-sussex-premium-3x100-un-15800.html"
+  },
+  {
+   "cadena": "Maxiconsumo",
+   "sucursal": "Moreno",
+   "categoria": "Rollos de cocina",
+   "nombre": "ROLLO DE COCINA SUSSEX CLASICO 3X50 UN",
+   "sku": "9334",
+   "precio_unidad": 2242.39,
+   "precio_bulto_por_unidad": 1949.9,
+   "precio_bulto_sin_iva": 1611.49,
+   "unidades_por_bulto": null,
+   "condicion": null,
+   "stock": "Disponibilidad crítica",
+   "url": "https://www.maxiconsumo.com/sucursal_moreno/limpieza/cocina/rollos-de-cocina/rollo-de-cocina-sussex-clasico-3x50-un-9334.html"
   },
   {
    "cadena": "Maxiconsumo",
