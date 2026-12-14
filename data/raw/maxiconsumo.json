@@ -1,6 +1,6 @@
 {
  "fuente": "https://www.maxiconsumo.com",
- "fecha": "2026-12-13T01:17:07.624808+00:00",
+ "fecha": "2026-12-14T01:00:42.604410+00:00",
  "productos": [
   {
    "cadena": "Maxiconsumo",
@@ -2638,6 +2638,20 @@
    "cadena": "Maxiconsumo",
    "sucursal": "Moreno",
    "categoria": "Aceites",
+   "nombre": "ACEITE MOLTO OLIVA PET 500 CC",
+   "sku": "24294",
+   "precio_unidad": 10349.88,
+   "precio_bulto_por_unidad": 8999.9,
+   "precio_bulto_sin_iva": 7437.93,
+   "unidades_por_bulto": 12,
+   "condicion": null,
+   "stock": "En stock",
+   "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/aceites-y-vinagres/aceites/aceite-molto-oliva-pet-500-cc-24294.html"
+  },
+  {
+   "cadena": "Maxiconsumo",
+   "sucursal": "Moreno",
+   "categoria": "Aceites",
    "nombre": "ACEITE MAROLIO GIRASOL PVC 3 LT",
    "sku": "609",
    "precio_unidad": 11499.88,
@@ -2787,20 +2801,6 @@
    "condicion": null,
    "stock": "En stock",
    "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/aceites-y-vinagres/aceites/aceite-natura-oliva-pet-500-cc-25131.html"
-  },
-  {
-   "cadena": "Maxiconsumo",
-   "sucursal": "Moreno",
-   "categoria": "Aceites",
-   "nombre": "ACEITE CAÑUELAS OLIVA CLASICO LATA 500 CC",
-   "sku": "20105",
-   "precio_unidad": 14949.89,
-   "precio_bulto_por_unidad": 12999.9,
-   "precio_bulto_sin_iva": 10743.72,
-   "unidades_por_bulto": 6,
-   "condicion": null,
-   "stock": "En stock",
-   "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/aceites-y-vinagres/aceites/aceite-canuelas-oliva-clasico-lata-500-cc-20105.html"
   },
   {
    "cadena": "Maxiconsumo",
@@ -4290,20 +4290,6 @@
    "cadena": "Maxiconsumo",
    "sucursal": "Moreno",
    "categoria": "Yerba",
-   "nombre": "YERBA TARAGUI 4 FLEX 500 GR",
-   "sku": "26376",
-   "precio_unidad": 2012.39,
-   "precio_bulto_por_unidad": 1749.9,
-   "precio_bulto_sin_iva": 1446.2,
-   "unidades_por_bulto": 10,
-   "condicion": null,
-   "stock": "En stock",
-   "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/infusiones/yerbas/yerba-taragui-4-flex-500-gr-26376.html"
-  },
-  {
-   "cadena": "Maxiconsumo",
-   "sucursal": "Moreno",
-   "categoria": "Yerba",
    "nombre": "YERBA ROMANCE 500 GR",
    "sku": "16169",
    "precio_unidad": 2069.88,
@@ -5447,20 +5433,6 @@
    "condicion": null,
    "stock": "En stock",
    "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/infusiones/cafe-y-maltas/malta-maltife-fortificado-pote-170-gr-627.html"
-  },
-  {
-   "cadena": "Maxiconsumo",
-   "sucursal": "Moreno",
-   "categoria": "Café",
-   "nombre": "CAFE DOLCA SUAVE 100 GR",
-   "sku": "19447",
-   "precio_unidad": 5634.88,
-   "precio_bulto_por_unidad": 4899.9,
-   "precio_bulto_sin_iva": 4049.5,
-   "unidades_por_bulto": 6,
-   "condicion": null,
-   "stock": "En stock",
-   "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/infusiones/cafe-y-maltas/cafe-dolca-suave-100-gr-19447.html"
   },
   {
    "cadena": "Maxiconsumo",
@@ -9484,6 +9456,62 @@
    "cadena": "Maxiconsumo",
    "sucursal": "Moreno",
    "categoria": "Gaseosas",
+   "nombre": "GASEOSA FRESHY COLA 2.25 LT",
+   "sku": "7981",
+   "precio_unidad": 1437.39,
+   "precio_bulto_por_unidad": 1249.91,
+   "precio_bulto_sin_iva": 1032.98,
+   "unidades_por_bulto": 6,
+   "condicion": null,
+   "stock": "En stock",
+   "url": "https://www.maxiconsumo.com/sucursal_moreno/bebidas/gaseosas/gaseosa-freshy-cola-2-25-lt-7981.html"
+  },
+  {
+   "cadena": "Maxiconsumo",
+   "sucursal": "Moreno",
+   "categoria": "Gaseosas",
+   "nombre": "GASEOSA FRESHY POMELO 2.25 LT",
+   "sku": "7983",
+   "precio_unidad": 1437.39,
+   "precio_bulto_por_unidad": 1249.91,
+   "precio_bulto_sin_iva": 1032.98,
+   "unidades_por_bulto": 6,
+   "condicion": null,
+   "stock": "En stock",
+   "url": "https://www.maxiconsumo.com/sucursal_moreno/bebidas/gaseosas/gaseosa-freshy-pomelo-2-25-lt-7983.html"
+  },
+  {
+   "cadena": "Maxiconsumo",
+   "sucursal": "Moreno",
+   "categoria": "Gaseosas",
+   "nombre": "GASEOSA FRESHY TONICA 2.25 LT",
+   "sku": "19188",
+   "precio_unidad": 1437.39,
+   "precio_bulto_por_unidad": 1249.91,
+   "precio_bulto_sin_iva": 1032.98,
+   "unidades_por_bulto": 6,
+   "condicion": null,
+   "stock": "En stock",
+   "url": "https://www.maxiconsumo.com/sucursal_moreno/bebidas/gaseosas/gaseosa-freshy-tonica-2-25-lt-19188.html"
+  },
+  {
+   "cadena": "Maxiconsumo",
+   "sucursal": "Moreno",
+   "categoria": "Gaseosas",
+   "nombre": "GASEOSA FRESHY GUARANA 2.25 LT",
+   "sku": "19301",
+   "precio_unidad": 1437.39,
+   "precio_bulto_por_unidad": 1249.91,
+   "precio_bulto_sin_iva": 1032.98,
+   "unidades_por_bulto": 6,
+   "condicion": null,
+   "stock": "En stock",
+   "url": "https://www.maxiconsumo.com/sucursal_moreno/bebidas/gaseosas/gaseosa-freshy-guarana-2-25-lt-19301.html"
+  },
+  {
+   "cadena": "Maxiconsumo",
+   "sucursal": "Moreno",
+   "categoria": "Gaseosas",
    "nombre": "GASEOSA PEPSI COLA 354 CC",
    "sku": "1605",
    "precio_unidad": 1494.89,
@@ -9535,20 +9563,6 @@
    "condicion": null,
    "stock": "En stock",
    "url": "https://www.maxiconsumo.com/sucursal_moreno/bebidas/gaseosas/gaseosa-paso-de-los-toros-pomelo-269-cc-26510.html"
-  },
-  {
-   "cadena": "Maxiconsumo",
-   "sucursal": "Moreno",
-   "categoria": "Gaseosas",
-   "nombre": "GASEOSA SPRITE 600 CC",
-   "sku": "14976",
-   "precio_unidad": 1839.9,
-   "precio_bulto_por_unidad": 1599.91,
-   "precio_bulto_sin_iva": 1322.24,
-   "unidades_por_bulto": 6,
-   "condicion": null,
-   "stock": "En stock",
-   "url": "https://www.maxiconsumo.com/sucursal_moreno/bebidas/gaseosas/gaseosa-sprite-600-cc-14976.html"
   },
   {
    "cadena": "Maxiconsumo",
@@ -9815,20 +9829,6 @@
    "condicion": null,
    "stock": "En stock",
    "url": "https://www.maxiconsumo.com/sucursal_moreno/bebidas/gaseosas/gaseosa-seven-up-3-lt-24430.html"
-  },
-  {
-   "cadena": "Maxiconsumo",
-   "sucursal": "Moreno",
-   "categoria": "Gaseosas",
-   "nombre": "GASEOSA COCA COLA ZERO 1.75 LT",
-   "sku": "25471",
-   "precio_unidad": 4254.89,
-   "precio_bulto_por_unidad": 3699.9,
-   "precio_bulto_sin_iva": 3057.77,
-   "unidades_por_bulto": 8,
-   "condicion": null,
-   "stock": "En stock",
-   "url": "https://www.maxiconsumo.com/sucursal_moreno/bebidas/gaseosas/gaseosa-coca-cola-zero-1-75-lt-25471.html"
   },
   {
    "cadena": "Maxiconsumo",
